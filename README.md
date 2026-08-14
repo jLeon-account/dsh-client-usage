@@ -2,6 +2,16 @@
 
 DSH web 客户端插件：在对话输入框下方的 dock 区显示 **API 用量** —— token 用量分桶（缓存未命中输入 / 缓存命中输入 / 输出）、缓存命中率、上下文占用百分比，以及按 DeepSeek 官方定价估算的费用（支持峰谷时段自动计价）。
 
+## 截图
+
+输入框下方一行用量显示：
+
+![usage line](screenshots/usage-line.png)
+
+点击展开明细面板：
+
+![usage panel](screenshots/usage-panel.png)
+
 ## 显示内容
 
 - 输入框下方一行小字（与内置 StatsLine 并列，位于其右侧）：
